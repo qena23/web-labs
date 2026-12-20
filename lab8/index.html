@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторная работа №8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <small>Лабораторная работа №8</small>
+    <h1>Условия и массивы</h1>
+
+    <section>
+        <h2>1. Калькулятор любви</h2>
+        <button onclick="love()">Ввести имена</button>
+        <output id="loveResult"></output>
+    </section>
+
+    <section>
+        <h2>2. Индекс массы тела</h2>
+        <button onclick="bmi()">Рассчитать ИМТ</button>
+        <output id="bmiResult"></output>
+    </section>
+
+    <section>
+        <h2>3. Високосный год</h2>
+        <button onclick="checkYear()">Проверить год</button>
+        <output id="yearResult"></output>
+    </section>
+
+    <section>
+        <h2>4. Кто оплачивает ужин?</h2>
+        <p id="people"></p>
+        <button onclick="dinner(names)">Выбрать случайно</button>
+        <output id="dinnerResult"></output>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
