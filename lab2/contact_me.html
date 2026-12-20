@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact me</title>
+    <style>
+        #result { display: none; }
+        #result:target { display: block; }
+    </style>
+</head>
+<body>
+    <h1>Contact me</h1>
+    <p>Это учебная форма. Используйте вымышленные данные.</p>
+    <form action="contact_me.html#result" method="get">
+        <p>
+            <label for="surname">Фамилия</label>
+            <input id="surname" type="text" autocomplete="family-name" required>
+        </p>
+        <p>
+            <label for="name">Имя</label>
+            <input id="name" type="text" autocomplete="given-name" required>
+        </p>
+        <p>
+            <label for="email">Электронная почта</label>
+            <input id="email" type="email" autocomplete="email" required>
+        </p>
+        <p>
+            <label for="phone">Номер телефона</label>
+            <input id="phone" type="tel" autocomplete="tel" pattern="[+]?[0-9][0-9 \(\)\-]{6,19}" title="Введите номер телефона с кодом города или оператора" required>
+        </p>
+        <label class="consent">
+            <input type="radio" name="consent" value="yes" required>
+            Даю согласие на обработку персональных данных
+        </label>
+        <p><button type="submit">Отправить</button></p>
+    </form>
+    <p id="result">Поля заполнены верно. Данные не отправлены.</p>
+    <p><a href="index.html">Вернуться на главную</a></p>
+</body>
+</html>
