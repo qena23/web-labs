@@ -1,0 +1,15 @@
+{
+  "name": "lab11",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild task1/index.js task2/index.js task3/index.js task4/index.js task5/index.js task6/index.js task7/index.js task8/index.js task9/index.js task10/index.js --bundle --loader:.js=jsx --minify --legal-comments=none --outdir=build"
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-dom": "17.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
