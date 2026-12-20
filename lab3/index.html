@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алексей Крылов — Прикладная информатика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top home">
+        <header class="wrap">
+            <a class="brand" href="index.html">
+                <img src="images/ak.svg" width="38" height="38" alt="">
+                Алексей Крылов
+            </a>
+            <nav>
+                <a href="index.html" aria-current="page">Обо мне</a>
+                <a href="index.html#study">Учёба</a>
+                <a href="index.html#ide">Сравнение IDE</a>
+                <a href="group.html">Моя группа</a>
+                <a href="contact_me.html">Контакты</a>
+            </nav>
+            <div class="icons">
+                <a href="https://vk.com/"><img src="images/vk.svg" alt="ВКонтакте"></a>
+                <a href="https://t.me/"><img src="images/telegram.svg" alt="Telegram"></a>
+                <a href="https://github.com/"><img src="images/github.svg" alt="GitHub"></a>
+            </div>
+        </header>
+        <div class="wrap intro">
+            <div class="about">
+                <h1>
+                    <small>2 курс &nbsp; / &nbsp; Институт цифры КемГУ</small>
+                    Алексей Крылов
+                    <span>Прикладная информатика</span>
+                </h1>
+                <p>Привет! Я учусь в <a href="https://kemsu.ru/">Кемеровском государственном университете</a>. Люблю писать на Python, а после пар играю в волейбол.</p>
+                <a class="button" href="contact_me.html">Связаться со мной</a>
+            </div>
+            <img class="laptop" src="images/laptop.jpg" alt="Ноутбук с открытым редактором кода и жёлтая кружка">
+        </div>
+    </div>
+
+    <main class="wrap" id="study">
+        <div class="heading">
+            <p>Бакалавриат &nbsp; / &nbsp; 2025–2029</p>
+            <h2>Моя учёба</h2>
+        </div>
+        <div class="study">
+            <a class="photo" href="group.html">
+                <img src="images/desk.jpg" alt="Рабочее место с ноутбуком и монитором">
+                <span>Группа ПИ-251 ↗</span>
+            </a>
+            <section class="panel">
+                <h3>Что я изучаю</h3>
+                <ul class="subjects">
+                    <li>Веб-разработку на HTML и CSS</li>
+                    <li>Программирование на Python</li>
+                    <li>Базы данных и запросы на SQL</li>
+                </ul>
+                <p>Планирую закончить бакалавриат в 2029 году.</p>
+            </section>
+        </div>
+
+        <details id="ide">
+            <summary>Сравнение сред разработки (IDE)</summary>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Среда</th>
+                        <th scope="col">Язык</th>
+                        <th scope="col">Для каких задач</th>
+                        <th scope="col">Пример проекта</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">PyCharm</th>
+                        <td>Python</td>
+                        <td>Скрипты и анализ данных</td>
+                        <td>Подсчёт среднего балла</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">IntelliJ IDEA</th>
+                        <td>Java, Kotlin</td>
+                        <td>Серверные приложения</td>
+                        <td>Чат для группы</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">WebStorm</th>
+                        <td>JavaScript, TypeScript</td>
+                        <td>Сайты и веб-приложения</td>
+                        <td>Сайт-визитка</td>
+                    </tr>
+                </tbody>
+            </table>
+        </details>
+    </main>
+
+    <footer class="wrap">
+        <h2>Мои социальные сети</h2>
+        <ul>
+            <li>💬 <a href="https://vk.com/">ВКонтакте</a></li>
+            <li>✈️ <a href="https://t.me/">Telegram</a></li>
+            <li>💻 <a href="https://github.com/">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

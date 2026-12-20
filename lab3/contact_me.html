@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Связаться со мной — Алексей Крылов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top">
+        <header class="wrap">
+            <a class="brand" href="index.html">
+                <img src="images/ak.svg" width="38" height="38" alt="">
+                Алексей Крылов
+            </a>
+            <nav>
+                <a href="index.html">Обо мне</a>
+                <a href="index.html#study">Учёба</a>
+                <a href="index.html#ide">Сравнение IDE</a>
+                <a href="group.html">Моя группа</a>
+                <a href="contact_me.html" aria-current="page">Контакты</a>
+            </nav>
+            <div class="icons">
+                <a href="https://vk.com/"><img src="images/vk.svg" alt="ВКонтакте"></a>
+                <a href="https://t.me/"><img src="images/telegram.svg" alt="Telegram"></a>
+                <a href="https://github.com/"><img src="images/github.svg" alt="GitHub"></a>
+            </div>
+        </header>
+    </div>
+
+    <main class="wrap inner contact">
+        <div>
+            <p class="label" lang="en">Contact me</p>
+            <h1>Связаться со мной</h1>
+            <p>Это учебная форма. Для проверки укажите вымышленные данные.</p>
+        </div>
+        <div class="panel">
+            <form action="contact_me.html#result" method="get">
+                <p>
+                    <label for="surname">Фамилия</label>
+                    <input id="surname" type="text" autocomplete="family-name" required>
+                </p>
+                <p>
+                    <label for="name">Имя</label>
+                    <input id="name" type="text" autocomplete="given-name" required>
+                </p>
+                <p>
+                    <label for="email">Электронная почта</label>
+                    <input id="email" type="email" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="phone">Номер телефона</label>
+                    <input id="phone" type="tel" autocomplete="tel" pattern="[+]?[0-9][0-9 \(\)\-]{6,19}" title="Введите номер телефона с кодом города или оператора" required>
+                </p>
+                <label class="consent">
+                    <input type="radio" name="consent" value="yes" required>
+                    Даю согласие на обработку персональных данных
+                </label>
+                <p><button type="submit">Отправить</button></p>
+            </form>
+            <p id="result">Поля заполнены верно. Это учебная форма, данные никуда не отправлены.</p>
+        </div>
+    </main>
+
+    <footer class="wrap">
+        <h2>Мои социальные сети</h2>
+        <ul>
+            <li>💬 <a href="https://vk.com/">ВКонтакте</a></li>
+            <li>✈️ <a href="https://t.me/">Telegram</a></li>
+            <li>💻 <a href="https://github.com/">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
