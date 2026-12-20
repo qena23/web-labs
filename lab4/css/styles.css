@@ -1,0 +1,69 @@
+@font-face {
+    font-family: Sacramento;
+    src: url("../fonts/Sacramento.ttf");
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url("../fonts/Montserrat.ttf");
+}
+
+body {
+    margin: 0;
+    background-color: #e4f9f5;
+    color: #66bfbf;
+    text-align: center;
+}
+
+.top-container {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: Sacramento, cursive;
+    font-size: 5.625rem;
+    margin: 18vh 0 0;
+}
+
+h2 {
+    font-family: Montserrat, sans-serif;
+    font-weight: normal;
+    font-size: 2.5rem;
+    margin: 4vh 0;
+}
+
+.pro {
+    text-decoration: underline;
+}
+
+.top-cloud {
+    position: absolute;
+    top: 5%;
+    right: 20%;
+    width: 10%;
+}
+
+.bottom-cloud {
+    position: absolute;
+    bottom: 38%;
+    left: 16%;
+    width: 10%;
+}
+
+.mountain {
+    width: 40%;
+    margin-top: auto;
+}
+
+@media (max-width: 760px) {
+    h1 { font-size: 4rem; margin-top: 24vh; }
+    h2 { font-size: 1.6rem; }
+    .top-cloud, .bottom-cloud { width: 22%; }
+    .top-cloud { right: 10%; }
+    .bottom-cloud { left: 8%; bottom: 33%; }
+    .mountain { width: 90%; }
+}
