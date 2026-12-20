@@ -1,0 +1,160 @@
+@font-face {
+    font-family: Montserrat;
+    src: url("../fonts/Montserrat.ttf");
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url("../fonts/Ubuntu-Bold.ttf");
+    font-weight: bold;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.5;
+}
+
+h3 {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+p {
+    color: #777;
+}
+
+#title {
+    background-color: #ff3c68;
+    color: #fff;
+    padding: 3% 15% 7%;
+    text-align: left;
+    overflow: hidden;
+}
+
+.navbar {
+    padding: 0 0 4.5rem;
+}
+
+.navbar-brand {
+    font-family: Ubuntu, sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-item {
+    padding: 0 18px;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: white;
+}
+
+.nav-link:hover, .navbar-brand:hover {
+    color: #ffe2ea;
+}
+
+.navbar-toggler {
+    color: white;
+    border: 1px solid white;
+}
+
+.download-button {
+    margin: 5% 3% 0 5%;
+}
+
+.title-image {
+    width: 60%;
+    transform: rotate(25deg);
+    position: absolute;
+    right: 20%;
+}
+
+#features {
+    padding: 7% 15%;
+    margin: 0;
+}
+
+#features i {
+    color: #ef8172;
+    margin: 20px 0;
+}
+
+#testimonials {
+    padding: 4% 15%;
+}
+
+#testimonials img {
+    width: 100px;
+}
+
+#press img {
+    width: 17%;
+    margin: 2%;
+}
+
+#pricing {
+    padding: 5%;
+}
+
+#pricing .row {
+    margin-top: 40px;
+}
+
+#pricing .col-md-4 {
+    padding-bottom: 25px;
+}
+
+#cta {
+    background-color: #ff3c68;
+    color: white;
+    padding: 7% 15%;
+}
+
+#cta h3 {
+    font-size: 2.5rem;
+    line-height: 1.5;
+}
+
+#footer {
+    padding: 6% 0;
+}
+
+#footer i {
+    margin: 18px 10px;
+}
+
+@media (min-width: 992px) and (max-width: 1240px) {
+    #title { padding: 3% 8% 7%; }
+    .download-button { font-size: 1rem; }
+}
+
+@media (max-width: 991px) {
+    #title {
+        text-align: center;
+        padding: 5% 7% 0;
+    }
+
+    .navbar { padding-bottom: 2rem; }
+    .nav-item { padding: 0; }
+    .title-image {
+        position: static;
+        transform: none;
+        max-width: 270px;
+        margin: 36px auto -80px;
+    }
+}
+
+@media (max-width: 575px) {
+    h1, h2, #cta h3 { font-size: 2rem; }
+    .download-button { font-size: 1rem; }
+}
