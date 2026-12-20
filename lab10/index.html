@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторная работа №10</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main>
+        <a href="../index.html">← Все работы</a>
+        <h1>Таймеры и даты</h1>
+        <p>Здесь примеры работают в браузере. Результаты запуска в Node.js приведены в <a href="report.pdf">отчёте по лабораторной №10 (PDF)</a>.</p>
+        <h2>Таймеры JavaScript</h2>
+        <button id="run">Запустить таймеры</button>
+        <pre id="log" aria-live="polite">Привет, Node.js!</pre>
+        <h2>Расчёт срока сдачи с Day.js</h2>
+        <form>
+            <label>Дата выдачи <input id="start" type="date" value="2026-09-01" required></label>
+            <label>Срок в днях <input id="days" type="number" min="0" max="36500" value="14" required></label>
+            <button>Рассчитать</button>
+            <output id="result"></output>
+        </form>
+    </main>
+    <script src="dayjs.min.js"></script>
+    <script src="ru.js"></script>
+    <script src="demo.js"></script>
+</body>
+</html>
