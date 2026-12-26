@@ -1,8 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom";
 
-const surname = "Крылов";
-const name = "Алексей";
+const surname = "Мамутов";
+const name = "Гена";
 const luckyNumber = 10;
 
 ReactDOM.render(
